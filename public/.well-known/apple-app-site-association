@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["TEAMID.com.go7studio.stakd"],
+        "paths": ["/play/*", "/share/*", "/daily/*"]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": ["TEAMID.com.go7studio.stakd"]
+  }
+}

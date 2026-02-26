@@ -22,6 +22,43 @@ export const metadata: Metadata = {
   },
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SortBloom",
+  "alternateName": "SortBloom: Zen Block Puzzle",
+  "applicationCategory": "GameApplication",
+  "applicationSubCategory": "Puzzle",
+  "operatingSystem": "Android",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Go7Studio",
+    "url": "https://go7studio.com"
+  },
+  "url": "https://sortbloom.com",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.go7studio.stakd",
+  "description": "Sort colorful blocks and grow a peaceful zen garden. A relaxing block-sorting puzzle game with 25 ranks, 48 achievements, and a garden that grows as you play.",
+  "screenshot": "https://sortbloom.com/screenshots/gameplay.png",
+  "keywords": "zen puzzle, block sort, color sort, relaxing game, zen garden, puzzle game, brain teaser, casual game"
+};
+
+const orgJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Go7Studio",
+  "url": "https://go7studio.com",
+  "logo": "https://go7studio.com/images/logo.png",
+  "sameAs": [
+    "https://twitter.com/sortbloom",
+    "https://instagram.com/sortbloom"
+  ]
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -29,6 +66,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
+        <link rel="canonical" href="https://sortbloom.com" />
+      </head>
       <body className={`${inter.variable} font-sans antialiased`}>
         {children}
       </body>
