@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --zen-green: #4A7C59;
+  --warm-cream: #F5E6D3;
+  --bloom-pink: #E8A0BF;
+  --text-dark: #2D3436;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  
+  --color-zen-green: var(--zen-green);
+  --color-warm-cream: var(--warm-cream);
+  --color-bloom-pink: var(--bloom-pink);
+  --color-text-dark: var(--text-dark);
+}
+
+body {
+  background: #ffffff;
+  color: var(--text-dark);
+}
+
+html {
+  scroll-behavior: smooth;
+}
