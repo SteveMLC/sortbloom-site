@@ -206,6 +206,28 @@ export default function Home() {
             </div>
             
             <div>
+              <h4 className="font-bold mb-4">Studio</h4>
+              <div className="space-y-2">
+                <a 
+                  href="https://go7studio.com" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block text-white/80 hover:text-white transition-colors"
+                >
+                  Made by Go7Studio 🎮
+                </a>
+                <a 
+                  href="https://go7studio.com/games" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block text-white/80 hover:text-white transition-colors"
+                >
+                  More Games
+                </a>
+              </div>
+            </div>
+            
+            <div>
               <h4 className="font-bold mb-4">Legal</h4>
               <div className="space-y-2">
                 <a href="/privacy" className="block text-white/80 hover:text-white transition-colors">

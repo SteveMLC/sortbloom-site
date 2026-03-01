@@ -41,9 +41,11 @@ const jsonLd = {
     "url": "https://go7studio.com"
   },
   "url": "https://sortbloom.com",
+  "sameAs": [
+    "https://go7studio.com/games/sortbloom"
+  ],
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.go7studio.stakd",
   "description": "Sort colorful blocks and grow a peaceful zen garden. A relaxing block-sorting puzzle game with 25 ranks, 48 achievements, and a garden that grows as you play.",
-  "screenshot": "https://sortbloom.com/screenshots/gameplay.png",
   "keywords": "zen puzzle, block sort, color sort, relaxing game, zen garden, puzzle game, brain teaser, casual game"
 };
 
@@ -52,10 +54,11 @@ const orgJsonLd = {
   "@type": "Organization",
   "name": "Go7Studio",
   "url": "https://go7studio.com",
-  "logo": "https://go7studio.com/images/logo.png",
+  "logo": "https://go7studio.com/images/branding/go7studio-logo-square.png",
   "sameAs": [
     "https://twitter.com/sortbloom",
-    "https://instagram.com/sortbloom"
+    "https://twitter.com/Go7Studio",
+    "https://sortbloom.com"
   ]
 };
 
